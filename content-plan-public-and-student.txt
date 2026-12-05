@@ -1,0 +1,69 @@
+DOCTOR TREATS - ALTERNATING PUBLIC + MEDICAL STUDENT CONTENT PLAN
+
+THE IDEA
+Same realistic 3D style and same account, two voices that alternate:
+  PUBLIC DAY  = "Doctor Treats: For You"   (patients and general public)
+  STUDENT DAY = "Doctor Treats: Exam Mode" (medical, pharmacy, nursing students)
+Both end with the same promise: "Follow Doctor Treats, we make your body make sense."
+Public viewers come for the shock and the story. Students come for the high-yield points. Each group also sees the other's posts, so the account feels bigger and more useful, and followers share to their own circle (family for public posts, classmates for student posts).
+
+HOW THE TWO TYPES DIFFER
+                    PUBLIC DAY                                   STUDENT DAY
+Hook                A relatable moment or shock fact             An exam-style question or "you will be asked this"
+                    ("Your funny bone is not a bone")            ("Ulnar nerve: where does it get hurt?")
+Voiceover           Plain words, no jargon, 40 s                 Correct terms, one mechanism, 45-55 s, ends with 1 mnemonic or high-yield line
+Last scene          "When to see a doctor" + simple tip          "High-yield box": 3 exam points on screen
+Caption             Short story + what to do + share trigger     Key points, clinical correlation, quiz question
+CTA                 "Send this to someone who..."                "Save for exams. Comment your answer."
+Stories             Poll: "Did you know this?"                   Quiz sticker: 1 MCQ from the video
+Pinned comment      "Which body mystery next?"                   "Answer to today's question is in 24 h. Guess below."
+
+WEEKLY RHYTHM (about 7 videos a week, same slots as now: 12:30 PM and 9 PM IST)
+Mon  PUBLIC   12:30 PM reel   |  9 PM story poll
+Tue  STUDENT  12:30 PM reel   |  9 PM quiz story
+Wed  PUBLIC   9 PM reel
+Thu  STUDENT  9 PM reel       |  12:30 PM answer story to Tuesday's quiz
+Fri  PUBLIC   12:30 PM reel
+Sat  STUDENT  12:30 PM reel   |  9 PM "Ask Doctor Treats" question box
+Sun  BEST OF  repost the top performing one with a new hook cover; reply to comments with videos
+Rule: never two of the same type in a row.
+
+WAYS TO MAKE BOTH AUDIENCES CONNECT WITH US
+- Name the community: "Doctor Treats family" (public) and "Exam Mode squad" (students).
+- Every video asks one question people can answer in one word in the comments. Reply to the first 20 comments within an hour.
+- Weekly "Ask Doctor Treats" question box in stories. Answer the best question as a reel (people love seeing their question become a video).
+- Students vote the next Exam Mode topic; the public votes the next For You topic.
+- Same video can serve both: post the public cut first, then a student cut a few days later with the high-yield end scene and student caption.
+- Face or voice: your own voice as the narrator makes both groups feel they know the doctor behind the page.
+- Always keep the hook cover rule: strong curiosity text on a clean realistic still.
+
+EXAMPLE: FUNNY BONE (use as the template)
+PUBLIC caption (already in doctor-treats-funny-bone.txt):
+  Hook: "Your funny bone is NOT a bone."  CTA: "Send this to someone who just hit their elbow."
+STUDENT caption:
+  Ulnar nerve at the elbow: why it tingles 🧠
+  - The "funny bone" is the ulnar nerve in the groove behind the medial epicondyle of the humerus, in the cubital tunnel region, where it is superficial with little padding.
+  - It supplies sensation to the little finger and the ulnar half of the ring finger, and moves most hand muscles (verify details against your anatomy textbook).
+  - Clinical link: cubital tunnel syndrome (ulnar neuropathy at the elbow) causes tingling or numbness in the ring and little finger and grip weakness; leaning on the elbow or long periods of elbow flexion can irritate the nerve.
+  - Quiz: Which fingers tingle when you hit the ulnar nerve at the elbow? Comment your answer, reveal in 24 h.
+  Save this for your nerve revision.
+STUDENT end scene (add 5 s): "High yield: ulnar nerve, medial epicondyle groove, little + ring finger, cubital tunnel syndrome."
+
+EXAMPLE: HEART ATTACK
+PUBLIC: warning signs + "call emergency help, do not drive yourself" (already in the video).
+STUDENT version: add end scene with "STEMI vs NSTEMI idea: troponin rise, ECG changes, urgent reperfusion" and a quiz: "Plaque rupture leads to what within minutes?" (answer: platelet plug and thrombus formation). Verify clinical details against your cardiology source before posting.
+
+NEXT 10 TOPICS (alternate, start with PUBLIC)
+1 PUBLIC   Goosebumps (video ready)
+2 STUDENT  Ulnar nerve high-yield (cut of funny bone with exam end scene)
+3 PUBLIC   Hiccups: why do they happen?
+4 STUDENT  Reflex arc, step by step
+5 PUBLIC   Why do we yawn?
+6 STUDENT  Beta blockers: how they slow the heart
+7 PUBLIC   What happens when you faint?
+8 STUDENT  Insulin: signalling and glucose uptake
+9 PUBLIC   Why does a paracetamol work on fever?
+10 STUDENT Antibiotic resistance mechanisms
+
+NOTE ON ACCURACY
+Student-level points must be checked against standard textbooks or guidelines. I will add a references line on every Exam Mode post.
